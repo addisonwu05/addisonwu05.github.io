@@ -173,8 +173,18 @@ section ul li {
   padding-left: 0.75rem;
 }
 
+/* Co-author names link to their homepages but read as plain black text, so an
+   author line doesn't turn into a row of blue. */
+a.author,
+a.author:visited,
+a.author:hover,
+a.author:focus {
+  color: inherit;
+  text-decoration: none;
+}
+
 /* Outlet names, talk names and the like are the only bold text inside a link
-   in an entry -- paper titles and author names are bold but unlinked. Holding
+   in an entry -- paper titles and author names are not. Holding
    these together means a press row can wrap onto another line without
    splitting "MIT Technology Review" across the break. */
 .pub-body a strong {
