@@ -20,6 +20,7 @@ so you can add them one at a time.
 | `sportd.png` | SportD: How do VLMs physically strategize? |
 | `adversarial_influence.png` | How does Adversarial Influence Scale in Multi-Agent Systems? |
 | `cheatbench.png` | CheatBench: Measuring Reward Gaming in AI Agents |
+| `reckless_rsi.png` | Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development |
 
 Notes:
 
