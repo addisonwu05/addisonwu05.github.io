@@ -216,6 +216,21 @@ a.author:focus {
   background: #fff;
 }
 
+/* Entries with long press lists: centring would float the figure halfway down
+   the text, so it starts level with the title instead. The offset matches the
+   space above the title's capitals. */
+.pub.fig-top {
+  align-items: flex-start;
+}
+
+.pub.fig-top .pub-fig {
+  margin-top: 0.3rem;
+}
+
+.pub.fig-top .pub-fig img {
+  object-position: top;
+}
+
 .pub-fig a {
   display: block;
   cursor: zoom-in;
