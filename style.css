@@ -187,6 +187,32 @@ a.author:focus {
   white-space: nowrap;
 }
 
+/* Media coverage: the outlets after the first few stay hidden until
+   "[+] more" is clicked, then appear in place, in their original order.
+   The toggle is a real button for keyboard use, dressed as a plain link. */
+.press-more {
+  display: none;
+}
+
+.press.open .press-more {
+  display: inline;
+}
+
+.press-toggle {
+  font: inherit;
+  color: #1a0dab;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.press-toggle:hover {
+  opacity: 0.8;
+}
+
 /* Publication entries: teaser figure left, details right */
 .pub {
   display: flex;
