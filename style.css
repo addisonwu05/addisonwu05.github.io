@@ -67,9 +67,7 @@ section h3 + ul li {
   margin: 0 0 0.5rem;
 }
 
-/* The last line of text sets the bottom of the header block, and the photo
-   stretches to exactly that. A trailing margin here would make the photo
-   overshoot the text, so the gap to the next section lives on .header. */
+/* The gap to the next section lives on .header, not on the last line. */
 .header-text p:last-child {
   margin-bottom: 0;
 }
@@ -93,21 +91,18 @@ section h3 + ul li {
   margin-bottom: 0.5rem;
 }
 
-/* The photo is exactly as tall as the text beside it. Stretching only does
-   that while the text is the taller of the two; with a short bio the photo's
-   own 200px height set the row and the text floated in the middle of it. Size
-   containment stops the image from contributing a height, so the text alone
-   sets the row and the photo fills it. Its width is in rem so that it scales
-   with the text: the bio wraps the same at any page scale, and the photo keeps
-   the same crop. */
+/* The photo is a fixed square, level with the top of the name. It used to
+   stretch to the height of the bio beside it, which only looked right while
+   the bio was short: a four-paragraph bio pulled it into a tall strip. Its
+   size is in rem so that it scales with the text: the bio wraps the same at
+   any page scale. */
 .profile-pic {
   width: 13.33rem;
-  height: auto;
-  align-self: stretch;
+  height: 13.33rem;
+  align-self: flex-start;
   object-fit: cover;
   margin-right: 1.5rem;
   flex-shrink: 0;
-  contain: size;
 }
 
 .header-text {
