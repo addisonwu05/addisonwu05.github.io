@@ -51,7 +51,21 @@ section h3 + ul li {
 .header {
   display: flex;
   align-items: stretch;
+  margin-bottom: 0.5rem;
+}
+
+/* The rest of the bio runs the full width under the photo, in the same
+   0.5rem paragraph rhythm. */
+.bio p {
+  margin: 0 0 0.5rem;
+}
+
+.bio {
   margin-bottom: 1rem;
+}
+
+.bio p:last-child {
+  margin-bottom: 0;
 }
 
 /* The photo's height comes from the text column beside it, so the two always
@@ -91,14 +105,14 @@ section h3 + ul li {
   margin-bottom: 0.5rem;
 }
 
-/* The photo is a fixed square, level with the top of the name. It used to
-   stretch to the height of the bio beside it, which only looked right while
-   the bio was short: a four-paragraph bio pulled it into a tall strip. Its
-   size is in rem so that it scales with the text: the bio wraps the same at
-   any page scale. */
+/* The photo is a square exactly as tall as the block beside it: the name,
+   the links, and the two opening lines of the bio, down to "worth doing."
+   That block is 11.1rem when the second line wraps once, as it does at full
+   width. The rest of the bio runs the full width underneath. The size is in
+   rem so it scales with the text and the match holds at any page scale. */
 .profile-pic {
-  width: 13.33rem;
-  height: 13.33rem;
+  width: 11.1rem;
+  height: 11.1rem;
   align-self: flex-start;
   object-fit: cover;
   margin-right: 1.5rem;
@@ -107,8 +121,7 @@ section h3 + ul li {
 
 .header-text {
   flex: 1;
-  /* Cap the bio at a comfortable reading measure. */
-  max-width: 54rem;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -344,6 +357,10 @@ a.author:focus {
   .header {
     flex-direction: column;
     align-items: flex-start;
+    margin-bottom: 0;
+  }
+
+  .bio {
     margin-bottom: 1.5rem;
   }
 
@@ -363,7 +380,8 @@ a.author:focus {
     margin-top: 0;
   }
 
-  .header-text p {
+  .header-text p,
+  .bio p {
     margin: 0.25rem 0;
     font-size: 0.95rem;
     overflow-wrap: break-word;
@@ -404,6 +422,7 @@ a.author:focus {
   }
 
   .header-text p,
+  .bio p,
   .links {
     font-size: 0.9rem;
   }
