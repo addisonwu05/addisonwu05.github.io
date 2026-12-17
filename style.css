@@ -114,6 +114,21 @@ section h3 + ul li {
   justify-content: center;
 }
 
+/* Logos in the bio sit in the line the way an emoji does: as tall as the
+   text, on its baseline. Each one is held to the word after it so a line
+   never breaks between a logo and its name. */
+.logo {
+  height: 1em;
+  width: auto;
+  vertical-align: -0.125em;
+  margin-right: 0.25em;
+  border-radius: 0.15em;
+}
+
+.lg {
+  white-space: nowrap;
+}
+
 /* Unified link styling */
 a,
 a:visited,
