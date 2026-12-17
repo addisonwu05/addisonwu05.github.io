@@ -55,7 +55,14 @@ section h3 + ul li {
 }
 
 /* The rest of the bio runs the full width under the photo, in the same
-   0.5rem paragraph rhythm. */
+   0.5rem paragraph rhythm. text-wrap: pretty keeps a paragraph from ending
+   on one stranded word; browsers without it get the non-breaking spaces in
+   the markup, which hold the last few words together. */
+.bio p,
+.header-text p {
+  text-wrap: pretty;
+}
+
 .bio p {
   margin: 0 0 0.5rem;
 }
