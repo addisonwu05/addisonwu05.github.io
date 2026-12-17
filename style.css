@@ -106,13 +106,13 @@ section h3 + ul li {
 }
 
 /* The photo is a square exactly as tall as the block beside it: the name,
-   the links, and the two opening paragraphs of the bio. That block is
-   12.7rem when the second paragraph wraps to three lines, as it does at full
-   width. The rest of the bio runs the full width underneath. The size is in
-   rem so it scales with the text and the match holds at any page scale. */
+   the links, and the opening paragraph of the bio. That block is 9rem when
+   the paragraph wraps to two lines, as it does at full width. The rest of
+   the bio runs the full width underneath. The size is in rem so it scales
+   with the text and the match holds at any page scale. */
 .profile-pic {
-  width: 12.7rem;
-  height: 12.7rem;
+  width: 9rem;
+  height: 9rem;
   align-self: flex-start;
   object-fit: cover;
   margin-right: 1.5rem;
