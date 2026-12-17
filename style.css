@@ -198,7 +198,10 @@ a.author:focus {
   display: inline;
 }
 
+/* The toggle sits on its own line under the list. */
 .press-toggle {
+  display: block;
+  width: fit-content;
   font: inherit;
   color: #1a0dab;
   background: none;
