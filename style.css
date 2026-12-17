@@ -143,7 +143,8 @@ section h2 {
   margin-top: 0;
 }
 
-/* Same size as the lab names in the timeline above it. */
+/* The homepage's two headings, a size up from body text. */
+#papers h2,
 #awards h2 {
   font-size: 1.15em;
 }
@@ -280,110 +281,33 @@ a.author:focus {
   display: none;
 }
 
-/* Homepage timeline. One grid for the whole thing, so the date column is
-   exactly as wide as the widest date and every entry's text starts on the same
-   line. The entries dissolve into it; the gap beside the dates is the photo's.
-   Dates sit flush with the photo's left edge, on the lab name's baseline
-   (the lab name is set larger, so top-aligning would leave the date high). */
-#timeline {
-  display: grid;
-  grid-template-columns: max-content 1fr;
-  column-gap: 1.5rem;
-  row-gap: 1.25rem;
-  align-items: baseline;
-  margin-bottom: 1.25rem;
-}
-
-.tl-entry {
-  display: contents;
-}
-
-/* Same size as the lab name beside it, but regular weight. */
-.tl-date {
-  white-space: nowrap;
-  font-variant-numeric: tabular-nums;
-  font-size: 1.15em;
-}
-
-.tl-org {
-  font-weight: bold;
-  font-size: 1.15em;
-}
-
-.tl-strands {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.tl-strands > li {
-  margin-top: 1.25rem;
-  padding-left: 0;
-}
-
-.tl-strands > li:first-child {
-  margin-top: 0.6rem;
-}
-
-/* The topic heads its papers. */
-.tl-topic {
-  font-weight: bold;
-}
-
-.tl-pubs {
-  margin-top: 0.5rem;
-}
-
-/* Papers inside the timeline: a smaller thumbnail, level with the title like
-   the publications page, and tighter spacing. */
-#timeline .pub {
+/* Homepage paper list: a smaller thumbnail than the publications page, level
+   with the title, and tighter spacing. */
+#papers .pub {
   margin-bottom: 0.9rem;
 }
 
-#timeline .pub-fig {
+#papers .pub-fig {
   width: 200px;
   margin-right: 1.25rem;
 }
 
-#timeline .pub-fig img {
+#papers .pub-fig img {
   height: 84px;
 }
 
 /* Press outlets read as links, not headlines. */
-#timeline .pub-body a strong {
+#papers .pub-body a strong {
   font-weight: normal;
 }
 
 @media (max-width: 640px) {
-  /* No room for a date column: the date leads the lab's line instead, on
-     its baseline, and everything below runs the full width of the screen. */
-  #timeline {
-    display: block;
-  }
-
-  .tl-entry {
-    display: grid;
-    grid-template-columns: max-content 1fr;
-    column-gap: 0.75rem;
-    align-items: baseline;
-    margin-bottom: 1.25rem;
-  }
-
-  .tl-body {
-    display: contents;
-  }
-
-  .tl-who,
-  .tl-strands {
-    grid-column: 1 / -1;
-  }
-
-  #timeline .pub-fig {
+  #papers .pub-fig {
     width: 130px;
     margin-right: 0.85rem;
   }
 
-  #timeline .pub-fig img {
+  #papers .pub-fig img {
     height: 60px;
   }
 
@@ -436,12 +360,12 @@ a.author:focus {
 }
 
 @media (max-width: 400px) {
-  #timeline .pub-fig {
+  #papers .pub-fig {
     width: 105px;
     margin-right: 0.75rem;
   }
 
-  #timeline .pub-fig img {
+  #papers .pub-fig img {
     height: 48px;
   }
 
