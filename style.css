@@ -236,8 +236,8 @@ a.author:focus {
   opacity: 0.8;
 }
 
-/* Publication entries: teaser figure left, details right, the figure centered
-   on the entry's text (title, authors, venue). */
+/* Publication entries: teaser figure left, details right, every figure
+   centered on its entry's text. */
 .pub {
   display: flex;
   align-items: center;
@@ -260,21 +260,6 @@ a.author:focus {
   object-fit: contain;
   object-position: center;
   background: #fff;
-}
-
-/* The first two papers, whose press and citation lines run well past the
-   figure, keep it level with the title instead: the box's top margin matches
-   the space above the title's capitals, and the figure sits at the top. */
-.pub.fig-top {
-  align-items: flex-start;
-}
-
-.pub.fig-top .pub-fig {
-  margin-top: 0.3rem;
-}
-
-.pub.fig-top .pub-fig img {
-  object-position: top;
 }
 
 .pub-fig a {
