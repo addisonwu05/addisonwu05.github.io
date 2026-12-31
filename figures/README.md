@@ -1,5 +1,9 @@
 # Paper teaser figures
 
+> **Not shown on the site.** The publication lists went text-only on
+> 2026-12-30, and the figure markup and `lightbox.js` were removed. These
+> images are kept here as an archive; the notes below describe the old setup.
+
 Drop a figure in this folder using the exact filename below and it shows up
 automatically next to that paper on both `index.html` and `publications.html`.
 Any file that isn't here yet is hidden (the entry just renders as plain text),

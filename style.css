@@ -236,108 +236,15 @@ a.author:focus {
   opacity: 0.8;
 }
 
-/* Publication entries: teaser figure left, details right */
+/* Publication entries: text only (the teaser figures were dropped
+   2026-12-30; the images are still in figures/). */
 .pub {
-  display: flex;
-  align-items: flex-start;
   margin-bottom: 1.5em;
 }
 
-.pub-fig {
-  flex-shrink: 0;
-  width: 280px;
-  margin-top: 0.3rem;
-  margin-right: 1.5rem;
-  line-height: 0;
-}
-
-/* Every figure occupies an identical box, so the entries line up in a grid.
-   object-fit: contain scales without cropping. Every figure starts level with
-   its title: the box's top margin matches the space above the title's capitals,
-   and the figure sits at the top of the box whatever its aspect ratio. */
-.pub-fig img {
-  width: 100%;
-  height: 105px;
-  object-fit: contain;
-  object-position: top;
-  background: #fff;
-}
-
-.pub-fig a {
-  display: block;
-  cursor: zoom-in;
-}
-
-.pub-fig a:hover img,
-.pub-fig a:focus img {
-  opacity: 0.75;
-}
-
-/* Full-size figure overlay (see lightbox.js) */
-.lightbox {
-  position: fixed;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  z-index: 100;
-  display: none;
-  align-items: center;
-  justify-content: center;
-  padding: 3rem;
-  background: rgba(0, 0, 0, 0.82);
-  cursor: zoom-out;
-}
-
-.lightbox.is-open {
-  display: flex;
-}
-
-.lightbox img {
-  max-width: 100%;
-  max-height: 100%;
-  object-fit: contain;
-  background: #fff;
-  border-radius: 4px;
-}
-
-.lightbox-close {
-  position: absolute;
-  top: 0.5rem;
-  right: 1rem;
-  padding: 0;
-  border: 0;
-  background: none;
-  color: #fff;
-  font-size: 2.75rem;
-  line-height: 1;
-  cursor: pointer;
-}
-
-.pub-body {
-  flex: 1;
-  min-width: 0;
-}
-
-/* Entries without a figure (or whose figure fails to load) fall back to
-   full-width text, so nothing breaks before the images are added. */
-.pub.no-fig .pub-fig {
-  display: none;
-}
-
-/* Homepage paper list: a smaller thumbnail than the publications page, level
-   with the title, and tighter spacing. */
+/* Homepage paper list: tighter spacing than the publications page. */
 #papers .pub {
   margin-bottom: 0.9rem;
-}
-
-#papers .pub-fig {
-  width: 200px;
-  margin-right: 1.25rem;
-}
-
-#papers .pub-fig img {
-  height: 84px;
 }
 
 /* Press outlets read as links, not headlines. */
@@ -346,15 +253,6 @@ a.author:focus {
 }
 
 @media (max-width: 640px) {
-  #papers .pub-fig {
-    width: 130px;
-    margin-right: 0.85rem;
-  }
-
-  #papers .pub-fig img {
-    height: 60px;
-  }
-
   .container {
     margin: 1.25rem auto;
   }
@@ -397,27 +295,9 @@ a.author:focus {
   .links {
     font-size: 0.95rem;
   }
-
-  .pub-fig {
-    width: 130px;
-    margin-right: 0.85rem;
-  }
-
-  .pub-fig img {
-    height: 60px;
-  }
 }
 
 @media (max-width: 400px) {
-  #papers .pub-fig {
-    width: 105px;
-    margin-right: 0.75rem;
-  }
-
-  #papers .pub-fig img {
-    height: 48px;
-  }
-
   .profile-pic {
     width: 103px;
     height: 103px;
@@ -432,14 +312,5 @@ a.author:focus {
   .bio p,
   .links {
     font-size: 0.9rem;
-  }
-
-  .pub-fig {
-    width: 105px;
-    margin-right: 0.75rem;
-  }
-
-  .pub-fig img {
-    height: 48px;
   }
 }
