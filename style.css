@@ -339,6 +339,27 @@ a.author:focus {
   height: 84px;
 }
 
+/* Alternating white / light gray rows. Each row is padded so the band
+   reaches past its text, and pulled out by the same amount (into the page's
+   side padding) so the text still lines up with the rest of the page. Rows
+   abut, so the bands, not margins, separate the entries. */
+.pub,
+#papers .pub {
+  margin: 0 -0.75rem;
+  padding: 0.85rem 0.75rem;
+}
+
+.pub:nth-of-type(even) {
+  background: #f5f5f5;
+}
+
+/* The figures are white-backed images in a white box; multiplying them onto
+   the row turns that white into the row's gray, so no white box sits on the
+   gray rows. On white rows this changes nothing. */
+.pub-fig img {
+  mix-blend-mode: multiply;
+}
+
 /* Press outlets read as links, not headlines. */
 #papers .pub-body a strong {
   font-weight: normal;
